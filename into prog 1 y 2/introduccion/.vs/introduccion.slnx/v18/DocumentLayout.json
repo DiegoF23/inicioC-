@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\DiegoFA\\Desktop\\Proyects\\Clases\\.net\\into prog 1 y 2\\introduccion\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4DDF5207-E06E-4CC3-AE7C-51EB769FC11C}|introduccion\\introduccion.csproj|c:\\users\\diegofa\\desktop\\proyects\\clases\\.net\\into prog 1 y 2\\introduccion\\introduccion\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4DDF5207-E06E-4CC3-AE7C-51EB769FC11C}|introduccion\\introduccion.csproj|solutionrelative:introduccion\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\DiegoFA\\Desktop\\Proyects\\Clases\\.net\\into prog 1 y 2\\introduccion\\introduccion\\Program.cs",
+              "RelativeDocumentMoniker": "introduccion\\Program.cs",
+              "ToolTip": "C:\\Users\\DiegoFA\\Desktop\\Proyects\\Clases\\.net\\into prog 1 y 2\\introduccion\\introduccion\\Program.cs",
+              "RelativeToolTip": "introduccion\\Program.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwBIAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T23:33:12.481Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

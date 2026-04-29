@@ -1,0 +1,7 @@
+C:\Users\DiegoFA\Desktop\Proyects\Clases\.net\into prog 1 y 2\introduccion\introduccion\bin\Debug\introduccion.exe.config
+C:\Users\DiegoFA\Desktop\Proyects\Clases\.net\into prog 1 y 2\introduccion\introduccion\bin\Debug\introduccion.exe
+C:\Users\DiegoFA\Desktop\Proyects\Clases\.net\into prog 1 y 2\introduccion\introduccion\bin\Debug\introduccion.pdb
+C:\Users\DiegoFA\Desktop\Proyects\Clases\.net\into prog 1 y 2\introduccion\introduccion\obj\Debug\introduccion.csproj.AssemblyReference.cache
+C:\Users\DiegoFA\Desktop\Proyects\Clases\.net\into prog 1 y 2\introduccion\introduccion\obj\Debug\introduccion.csproj.CoreCompileInputs.cache
+C:\Users\DiegoFA\Desktop\Proyects\Clases\.net\into prog 1 y 2\introduccion\introduccion\obj\Debug\introduccion.exe
+C:\Users\DiegoFA\Desktop\Proyects\Clases\.net\into prog 1 y 2\introduccion\introduccion\obj\Debug\introduccion.pdb
